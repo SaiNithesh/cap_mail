@@ -1,0 +1,50 @@
+### Get Call to Test API Response
+GET http://localhost:4004/capMailService/getTestResponse(accId='2076fc77-aa5b-11f0-a810-476bc8acb4b1', value='1761456300000')
+Content-Type: application/json
+Accept: application/json
+
+
+
+### Submit User Register Data
+POST http://localhost:4004/capMailService/submitRegisterData
+Content-Type: application/json
+Accept: application/json
+
+{
+    "data" : {
+        "caseId" : "2076fc77-aa5b-11f0-a810-476bc8acb4b1",
+        "ques1Res": "Poor",
+        "ques1_1Res": "No",
+        "ques2Res": "Please elaborate on your score and provide more details.",
+        "ques3Res": "Yes",
+        "ques4Res": "This was the First time",
+        "ques5Res": "Very Easy",
+        "ques6_1Res": "Excellent",
+        "ques6_2Res": "Good",
+        "ques6_3Res": "Poor",
+        "ques6_4Res": "Very Poor"
+    }
+}
+
+### Send Register Data Email to Team 
+POST http://localhost:4004/capMailService/sendDataMail
+Content-Type: application/json
+Accept: application/json
+
+{
+  
+  "data" : {
+        "email": "sainithesh21@gmail.com",
+        "salutation": "Mr",
+        "academicTitle": "Mr",
+        "firstName": "Sai",
+        "surname": "G",        
+        "street": "John Street",
+        "houseNumber": "21",
+        "postcode": "784521",
+        "city": "Bengaluru",
+        "country": "India",
+        "language": "English",
+        "phone": "7845136598"
+    }
+}
